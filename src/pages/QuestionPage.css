@@ -1,0 +1,59 @@
+.question-container {
+  height: calc(100vh - 60px); /* Adjust height to account for top space */
+  width: 100vw;
+  background-color: #ffffff;
+  color: #0a436a;
+  padding: 2rem;
+  margin-top: 60px; /* ✅ Adds top space */
+}
+
+.question-card {
+  max-width: 800px;
+  width: 100%;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+}
+
+.question-text {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #0a436a;
+}
+
+.option-btn {
+  background-color: #ffffff;
+  color: #0a436a;
+  border: 2px solid #0a436a;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.option-btn:hover {
+  background-color: #0a436a;
+  color: #ffffff;
+}
+
+.option-btn.selected {
+  background-color: #0a436a;
+  color: #ffffff;
+}
+
+.btn-secondary {
+  background-color: #0a436a !important;
+  border: none !important;
+}
+
+.btn-secondary:hover {
+  background-color: #105b8f !important;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  border: none;
+}
+
+.btn-danger:hover {
+  background-color: #b92d3a;
+}

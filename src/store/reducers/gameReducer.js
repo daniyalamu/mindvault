@@ -1,7 +1,10 @@
 import {
   GAME_START_REQUEST,
   GAME_START_SUCCESS,
-  GAME_START_FAILURE
+  GAME_START_FAILURE,
+  GAME_END_REQUEST,
+  GAME_END_SUCCESS,
+  GAME_END_FAILURE
 } from '../actions/gameActions';
 
 const initialState = {
@@ -13,6 +16,7 @@ const initialState = {
   startedAt: null,
   endedAt: null,
   loading: false,
+  endingGame: false,
   error: null
 };
 
@@ -41,6 +45,25 @@ const gameReducer = (state = initialState, action) => {
       return {
         ...state,
         loading: false,
+        error: action.payload
+      };
+    case GAME_END_REQUEST:
+      return {
+        ...state,
+        endingGame: true,
+        error: null
+      };
+    case GAME_END_SUCCESS:
+      return {
+        ...state,
+        finished: true,
+        endingGame: false,
+        error: null
+      };
+    case GAME_END_FAILURE:
+      return {
+        ...state,
+        endingGame: false,
         error: action.payload
       };
     default:

@@ -1,0 +1,98 @@
+.results-container {
+  height: calc(100vh - 60px);
+  width: 100vw;
+  background-color: #ffffff;
+  color: #0a436a;
+  padding: 2rem;
+  margin-top: 60px;
+  overflow-y: auto;
+}
+
+.results-card {
+  max-width: 800px;
+  width: 100%;
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 2rem;
+  margin: 0 auto;
+}
+
+.score-details {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #dee2e6;
+}
+
+.score-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.score-item:last-child {
+  border-bottom: none;
+}
+
+.score-item .label {
+  font-weight: 500;
+  color: #0a436a;
+}
+
+.score-item .value {
+  font-size: 1.2rem;
+  color: #0a436a;
+}
+
+.analysis-list {
+  max-height: 60vh;
+  overflow-y: auto;
+}
+
+.analysis-item {
+  transition: transform 0.2s;
+  background-color: #ffffff;
+}
+
+.analysis-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.option-display {
+  font-size: 0.95rem;
+}
+
+/* Button Styling - Match Application Theme */
+.results-container .btn-primary {
+  background-color: #0a436a !important;
+  border: none !important;
+  border-radius: 10px;
+}
+
+.results-container .btn-primary:hover {
+  background-color: #105b8f !important;
+}
+
+.results-container .btn-secondary {
+  background-color: #6c757d !important;
+  border: none !important;
+  border-radius: 10px;
+}
+
+.results-container .btn-secondary:hover {
+  background-color: #5a6268 !important;
+}
+
+.results-container .btn-info {
+  background-color: #0a436a !important;
+  border: none !important;
+  border-radius: 10px;
+}
+
+.results-container .btn-info:hover {
+  background-color: #105b8f !important;
+}
